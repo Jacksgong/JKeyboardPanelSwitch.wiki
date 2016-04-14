@@ -12,6 +12,10 @@
   - [全屏主题情况][KPSwitchFSPanelLayoutHandler_link]
   - [非全屏主题情况][KPSwitchPanelLayoutHandler_link]
 
+#### 参与开发
+
+- [提交PR说明](https://github.com/Jacksgong/JKeyboardPanelSwitch/wiki/%E6%AC%A2%E8%BF%8E%E6%8F%90%E4%BA%A4-Pull-requests)
+
 [KeyboardUtil_calculateKeyboardHeight_link]: https://github.com/Jacksgong/JKeyboardPanelSwitch/blob/master/library/src/main/java/cn/dreamtobe/kpswitch/util/KeyboardUtil.java#L196
 [KeyboardUtil_calculateKeyboardShowing_link]: https://github.com/Jacksgong/JKeyboardPanelSwitch/blob/master/library/src/main/java/cn/dreamtobe/kpswitch/util/KeyboardUtil.java#L247
 [KPSwitchRootLayoutHandler_link]: https://github.com/Jacksgong/JKeyboardPanelSwitch/blob/master/library/src/main/java/cn/dreamtobe/kpswitch/handler/KPSwitchRootLayoutHandler.java
