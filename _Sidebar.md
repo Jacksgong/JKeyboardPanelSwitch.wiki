@@ -1,6 +1,6 @@
 #### 使用引导
 
-- [全屏主题 或者 透明状态栏主题并且在`fitsSystemWindows=false` 情况下使用引导](https://github.com/Jacksgong/JKeyboardPanelSwitch/wiki/%E5%85%A8%E5%B1%8F%E4%B8%BB%E9%A2%98%E6%83%85%E5%86%B5)
+- [全屏主题 或者 透明状态栏主题并且在`fitsSystemWindows=false` 情况下使用引导](https://github.com/Jacksgong/JKeyboardPanelSwitch/wiki/%E5%85%A8%E5%B1%8F%E4%B8%BB%E9%A2%98-%E6%88%96%E8%80%85-%E9%80%8F%E6%98%8E%E7%8A%B6%E6%80%81%E6%A0%8F%E4%B8%BB%E9%A2%98%E5%B9%B6%E4%B8%94%E5%9C%A8fitsSystemWindows=false-%E6%83%85%E5%86%B5%E4%B8%8B%E4%BD%BF%E7%94%A8%E5%BC%95%E5%AF%BC)
 - [非全屏主题 或者 透明状态栏主题并且在`fitsSystemWindows=true` 情况下使用引导](https://github.com/Jacksgong/JKeyboardPanelSwitch/wiki/%E9%9D%9E%E5%85%A8%E5%B1%8F%E4%B8%BB%E9%A2%98-%E6%88%96%E8%80%85-%E9%80%8F%E6%98%8E%E7%8A%B6%E6%80%81%E6%A0%8F%E4%B8%BB%E9%A2%98%E5%B9%B6%E4%B8%94%E5%9C%A8fitsSystemWindows=true-%E6%83%85%E5%86%B5%E4%B8%8B%E4%BD%BF%E7%94%A8%E5%BC%95%E5%AF%BC)
 
 #### 基本原理
